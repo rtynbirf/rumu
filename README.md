@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/rumu"><img src="banner.png" width="100%" alt="rumu — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/rumu@main/repo-muse.svg" width="100%" alt="Муза rumu: мастерская САРКОФАГ · УДЖАТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 29 | 4 | 68 | 2026-11-28 | 1 |
+| 34 | 7 | 82 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# rumu
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/rumu"><img src="banner.png" width="100%" alt="rumu — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # rumu
 
